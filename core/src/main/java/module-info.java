@@ -32,6 +32,7 @@ open module info.openrocket.core {
 
 	// TODO: I'm a JPMS noob, so I just exported each package. Should really check which ones are actually needed.
 	exports info.openrocket.core.aerodynamics;
+	exports info.openrocket.core.flutter;
 	exports info.openrocket.core.aerodynamics.barrowman;
 	exports info.openrocket.core.appearance;
 	exports info.openrocket.core.appearance.defaults;
