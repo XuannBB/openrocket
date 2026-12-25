@@ -222,7 +222,8 @@ public class TrapezoidFinSetConfig extends FinSetConfig {
 			panel.add(filletMaterialPanel(), "span, grow, wrap");
 		}
 
-		mainPanel.add(panel, "grow, aligny 0");
+		mainPanel.add(panel, "grow, aligny 0, wrap");
+		mainPanel.add(new FinFlutterPanel(d, (TrapezoidFinSet) component, order), "span 2, growx, gaptop rel");
 
 		//// General and General properties
 		tabbedPane.insertTab(trans.get("TrapezoidFinSetCfg.tab.General"), null, mainPanel,
